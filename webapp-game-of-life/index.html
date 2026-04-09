@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conway's Spiel des Lebens</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Conway's Spiel des Lebens</h1>
+      <p class="subtitle">
+        Starte die Simulation, setze ein zufälliges Muster oder zeichne selbst durch
+        Klicken auf das Raster.
+      </p>
+
+      <section class="controls" aria-label="Steuerung">
+        <button id="toggle-run" type="button">Start</button>
+        <button id="step" type="button">Ein Schritt</button>
+        <button id="randomize" type="button">Zufällig</button>
+        <button id="clear" type="button">Leeren</button>
+
+        <label for="speed">
+          Geschwindigkeit
+          <input id="speed" type="range" min="2" max="25" value="10" />
+          <span id="speed-value">10</span> FPS
+        </label>
+      </section>
+
+      <canvas
+        id="life-canvas"
+        width="800"
+        height="520"
+        role="img"
+        aria-label="Raster für das Spiel des Lebens"
+      ></canvas>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
