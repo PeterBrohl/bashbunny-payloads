@@ -7,3 +7,16 @@
 * [Bash Bunny Forums](https://forums.hak5.org/index.php?/forum/92-bash-bunny/ "Bash Bunny Forums")
 * IRC: irc.hak5.org #BashBunny
 * Discord:  https://discord.gg/WuteWPf
+
+## Web-App: Conway's Spiel des Lebens
+
+Eine einfache Web-App befindet sich unter `webapp-game-of-life/`.
+
+### Starten
+
+```bash
+cd webapp-game-of-life
+python3 -m http.server 8080
+```
+
+Dann im Browser `http://localhost:8080` öffnen.
